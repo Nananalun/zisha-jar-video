@@ -1,0 +1,7 @@
+interface:
+  display_name: "Zisha Jar Video"
+  short_description: "Create reference-accurate, shoot-ready zisha jar grids and storyboards."
+  default_prompt: "Use $zisha-jar-video to align my zisha jar shooting needs, lock the product to the reference images, write a shootable script, then generate a realistic grid/storyboard and video prompts."
+
+policy:
+  allow_implicit_invocation: true
