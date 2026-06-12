@@ -23,6 +23,7 @@ assets/product-reference/
 - `structure.png` / `structure.jpg` / `structure.webp`：产品结构图或爆炸图。
 - `usage.png` / `usage.jpg` / `usage.webp`：使用教程图。
 - `finished-sprouts.png` / `finished-sprouts.jpg` / `finished-sprouts.webp`：豆芽成品效果图。
+- `finished-closeup.png` / `finished-closeup.jpg` / `finished-closeup.webp`：罐口成品近景图。
 - `extra-*.png` / `extra-*.jpg` / `extra-*.webp`：更清晰的产品图、局部图或后续补充参考图。
 
 如果目录里没有这些图片，不能假装已经有内置图。必须要求用户提供图片文件或确认文字锁定兜底。
@@ -39,6 +40,7 @@ assets/product-reference/
 - 结构图：锁定组件和比例，包括盖子、孔盘/压盘、罐身、底盘、同色陶质组件关系。
 - 使用图：锁定真实操作步骤，包括倒豆、放压盘、盖盖避光、淋水换水、自然沥水、成熟收成。
 - 成品效果图：锁定成品展示，包括红棕罐身、浅圆底盘、盖子斜靠、罐内直立密集浅黄豆芽。
+- 成品近景图：锁定罐口近景和芽苗密度，包括红棕厚口沿、罐内满铺浅黄芽苗、少量黑色豆壳/豆粒点缀、顶部自然饱满但不散乱。
 
 ## 产品视觉锁定块
 
@@ -81,6 +83,7 @@ assets/product-reference/
 
 - 成品展示应接近用户给的效果图：红棕紫砂罐放在浅圆底盘上，罐内长满直立浅黄豆芽，盖子可斜靠在旁边。
 - 成品罐口应被饱满芽苗覆盖，但仍能看出罐身是红棕陶罐。
+- 顶部近景可以表现密集浅黄芽苗和少量黑色豆壳/豆粒，但不能画成脏污、发霉或散落豆子。
 - 画面可以换成真实厨房、餐桌或窗边场景，但产品比例和成品生长状态不能变。
 
 ## 产品偏差自检

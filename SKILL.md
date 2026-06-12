@@ -20,6 +20,7 @@ description: 紫砂水培罐专用的四阶段真实拍摄辅助技能。用于�
 - `structure`：产品结构图/爆炸图。
 - `usage`：产品使用教程图。
 - `finished-sprouts`：成品效果图。
+- `finished-closeup`：成品顶部近景图。
 - `extra-*`：用户后续补充的更清晰产品图或局部图。
 
 如果用户在对话中提供新的产品图或更清晰图片，应建议保存到 `assets/product-reference/` 并同步到全局 skill 后再生成第三阶段图片。
